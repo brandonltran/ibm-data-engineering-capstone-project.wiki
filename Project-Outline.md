@@ -1,1 +1,7 @@
 1. [MySQL Online Transactional Processing Database](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/01%20-%20MySQL%20Online%20Transactional%20Processing%20Database)
+2. [MongoDB NoSQL Catalog Database](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/02%20-%20MongoDB%20NoSQL%20Catalog%20Database)
+3. [PostgreSQL Staging Data Warehouse](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/03%20-%20PostgreSQL%20Staging%20Data%20Warehouse)
+4. [IBM Db2 Production Data Warehouse](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/04%20-%20IBM%20Db2%20Production%20Data%20Warehouse)
+5. [Python Scripts & Automation](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/05%20-%20Python%20Scripts%20%26%20Automation)
+6. [Apache Airflow ETL & Data Pipelines](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/06%20-%20Apache%20Airflow%20ETL%20%26%20Data%20Pipelines)
+7. [Apache Spark Big Data Analytics](https://github.com/brandonltran/ibm-data-engineering-capstone-project/tree/main/07%20-%20Apache%20Spark%20Big%20Data%20Analytics)
